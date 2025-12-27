@@ -44,7 +44,6 @@ h1{
     border: 1px solid white;
     box-shadow: 0 0 2rem rgba(201, 188, 188, 0.2);
     width:20%;
-    height:20%;
     transition: all 0.3s ease;
     cursor: pointer;
 }
